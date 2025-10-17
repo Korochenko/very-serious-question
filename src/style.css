@@ -1,0 +1,40 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 370px;
+  height: 370px;
+  border: 2px solid rgb(236, 171, 182);
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: pink;
+}
+
+.container__image {
+}
+
+.image {
+  width: 210px;
+  height: 210px;
+}
+.button {
+  padding: 10px 10px;
+  background-color: palevioletred;
+  border: none;
+  cursor: pointer;
+}
+
+.button--yes {
+  margin-right: 40px;
+}
+.button--no {
+}
